@@ -50,14 +50,16 @@
             <p>
               Imaging optical design, physical optics simulation, optical
               metrology, tolerance analysis, wavefront sensing, signal
-              processing, system automation, and deflectometry.
+              processing, system automation, deflectometry, and failure
+              analysis (root cause analysis).
             </p>
           </article>
 
           <article class="skill-block">
             <h3>Software</h3>
             <p>
-              Zemax, MATLAB, Python, and AI coding.
+              Zemax, MATLAB, Python, machine learning, deep learning, and
+              AI-assisted programming.
             </p>
           </article>
         </div>
@@ -78,12 +80,17 @@
               <p class="project-time">May 2025 - Aug. 2025 / Cupertino, CA</p>
               <h3>Optical Engineer Intern, Apple Inc.</h3>
               <p>
-                At Apple, I worked on a light-field microscope system for 4D
-                measurement, contributing to tolerance analysis, alignment
-                planning, calibration, and implementation. I also developed
-                Python-based measurement automation and data-processing workflows
-                for quantitative sample characterization and irradiance
-                measurement.
+                Supported the sensing team's IR light-field microscope for
+                4D optical measurement, directing Zemax tolerance analysis,
+                alignment planning, calibration, and hardware bring-up.
+                Performance validation connected optical modeling with
+                experimental measurements.
+              </p>
+              <p>
+                Automated IR sample characterization, light-field data
+                stitching, and analysis in Python to assess sensing data
+                quality. These workflows supported quantitative irradiance
+                measurement and repeatable optical testing.
               </p>
             </div>
           </article>
@@ -96,11 +103,17 @@
               <p class="project-time">Jun. 2022 - Jul. 2023 / Menlo Park, CA</p>
               <h3>Display Optical Metrology Engineer, Leia Inc.</h3>
               <p>
-                At Leia Inc., I established optical metrology workflows for
-                micro-imprinted glasses-free 3D display panels. I quantified
-                moire, crosstalk, and image quality, then connected measured
-                optical performance with manufacturing fidelity through close
-                collaboration with design and fabrication teams.
+                Designed a metrology tool for display-mount alignment in mass
+                production and established characterization methods for
+                micro-imprinted, glasses-free 3D displays. Measurements covered
+                moire, crosstalk, image quality, and angular radiance using
+                conoscopy.
+              </p>
+              <p>
+                Correlated fabrication variation with measured optical
+                performance and worked with display-design and fabrication
+                teams to standardize metrology validation and troubleshooting
+                procedures.
               </p>
             </div>
           </article>
@@ -113,13 +126,16 @@
               <p class="project-time">Jun. 2021 - Aug. 2021 / Singapore</p>
               <h3>Optical Engineer Intern, Transcelestial</h3>
               <p>
-                I worked at Transcelestial on wireless laser communication
-                systems, redesigning the beacon-system camera in Zemax with a
-                projected 332% optical-efficiency improvement. The work also
-                included tolerance-aware design optimization, supplier
-                communication, budget-conscious component sourcing, and
-                ball-lens fiber coupling exploration for robust laser-fiber
-                alignment.
+                Redesigned the beacon-system camera for wireless laser
+                communication in Zemax, with a projected 332% improvement in
+                optical efficiency. Refined the design through tolerance
+                analysis while accounting for manufacturing constraints.
+              </p>
+              <p>
+                Evaluated component options and worked with suppliers on
+                manufacturability and specifications, obtaining a quotation
+                within the project budget. Investigated ball-lens fiber
+                coupling to improve the robustness of laser-to-fiber alignment.
               </p>
             </div>
           </article>
@@ -133,19 +149,124 @@
         </div>
 
         <div class="project-grid">
-          <article class="project-card">
-            <figure class="project-media cover">
-              <img src="Project/img/BESSEL wavefront sensing.png" alt="Bessel beam wavefront sensing project visual" />
+          <article class="project-card" id="ir-metasurface-metrology">
+            <figure class="project-media project-video-media">
+              <video src="Project/img/metasurface-line-scan.mp4"
+                poster="Project/img/metasurface-line-scan-poster.png"
+                preload="metadata" muted loop playsinline controls
+                aria-label="Simulation of line-scan deflectometry for infrared metasurface phase reconstruction"></video>
+              <figcaption>Line-scan phase reconstruction simulation</figcaption>
             </figure>
             <div class="project-copy">
-              <p class="project-time">Aug. 2025 - Present / University of Arizona</p>
+              <p class="project-time">Sep. 2026 - Present / Corlens</p>
+              <h3>Infrared Metasurface Phase Metrology</h3>
+              <p>
+                Leading a metrology project with Corlens from system
+                architecture through optical-bench bring-up. The system uses
+                line-scanning deflectometry to characterize metasurface phase
+                at infrared wavelengths near 10 &micro;m.
+              </p>
+              <p>
+                A scanned wire source and camera measurements encode local
+                phase gradients across the metasurface. Orthogonal scans
+                recover the slope field for phase reconstruction by numerical
+                integration. Current work connects optical modeling and
+                reconstruction algorithms with the bench implementation.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card c-scots-card" id="c-scots">
+            <div class="project-gallery" data-project-gallery aria-label="Deflectometry project images">
+            <figure class="project-media c-scots-media">
+              <img id="c-scots-animation" src="Project/img/c-scots-one-hour-poster.png"
+                data-animation="Project/img/c-scots-one-hour-relative.gif"
+                data-poster="Project/img/c-scots-one-hour-poster.png"
+                width="1440" height="912"
+                alt="One-hour relative surface changes measured by C-SCOTS and Zygo, with their difference maps and relative surface-height RMSE over time." />
+              <figcaption>
+                <span>One-hour surface tracking against Zygo</span>
+                <button type="button" data-animation-toggle aria-controls="c-scots-animation">Play animation</button>
+              </figcaption>
+            </figure>
+            <figure class="project-media" hidden>
+              <a href="Project/img/c-scots-experimental-setup.png" target="_blank" rel="noopener" aria-label="Open deflectometry experimental setup photo">
+                <img src="Project/img/c-scots-experimental-setup.png" width="605" height="806" alt="Deflectometry setup with a Fizeau interferometer, screen, camera, and deformable mirror labeled on the optical bench." />
+              </a>
+            </figure>
+            <div class="project-gallery-controls">
+              <button type="button" data-gallery-prev aria-label="Previous deflectometry image" title="Previous image">&larr;</button>
+              <span data-gallery-count aria-live="polite" aria-atomic="true">1 / 2</span>
+              <button type="button" data-gallery-next aria-label="Next deflectometry image" title="Next image">&rarr;</button>
+            </div>
+            </div>
+            <div class="project-copy">
+              <p class="project-time">May 2026 - Oct. 2026 / University of Arizona</p>
+              <h3>Calibrated Single Camera Deflectometry</h3>
+              <p>
+                C-SCOTS (Calibrated Software Configurable Optical Test System)
+                enables absolute surface measurement with a single off-axis
+                camera. The calibration combines screen irradiance-response
+                characterization and camera-coordinate calibration with
+                ray-tracing-based optimization of camera and screen pose,
+                magnification, and effective optical blur against
+                interferometric reference measurements.
+              </p>
+              <p>
+                Validated against Zygo interferometry, the system achieved
+                40.99 nm mean absolute surface-height RMSE across 144 test
+                measurements, 3.37 nm mean relative RMSE, and 2.19 nm
+                interferometer-referenced repeatability over a one-hour test.
+                Results were evaluated over a 16.15 mm diameter after removing
+                piston, tip, and tilt.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" id="bessel-wavefront-sensing">
+            <div class="project-gallery" data-project-gallery aria-label="Bessel wavefront sensing project images">
+            <figure class="project-media cover">
+              <a href="Project/img/bezel-network-workflow.png" target="_blank" rel="noopener" aria-label="Open BeZeL network and phase retrieval workflow">
+                <img src="Project/img/bezel-network-workflow.png" alt="BeZeL network combining two irradiance planes with self-attention, cross-attention, and iterative phase retrieval." />
+              </a>
+            </figure>
+            <figure class="project-media" hidden>
+              <a href="Project/img/bessel-wavefront-experimental-setup.png" target="_blank" rel="noopener" aria-label="Open Bessel wavefront sensing experimental setup photo">
+                <img src="Project/img/bessel-wavefront-experimental-setup.png" width="1165" height="842" alt="Bessel wavefront sensing setup with two cameras, beam splitters, a deformable mirror, single-mode fiber, and axicon grating." />
+              </a>
+            </figure>
+            <figure class="project-media" hidden>
+              <a href="Project/img/bezel-experimental-psf-stitching.png" target="_blank" rel="noopener" aria-label="Open Bessel experimental phase and stitched PSF comparison">
+                <img src="Project/img/bezel-experimental-psf-stitching.png" width="3022" height="1884" alt="BeZeL experimental validation comparing interferometer and retrieved phase maps, with stitched experimental and simulated PSFs at both observation planes." />
+              </a>
+            </figure>
+            <div class="project-gallery-controls">
+              <button type="button" data-gallery-prev aria-label="Previous Bessel wavefront sensing image" title="Previous image">&larr;</button>
+              <span data-gallery-count aria-live="polite" aria-atomic="true">1 / 3</span>
+              <button type="button" data-gallery-next aria-label="Next Bessel wavefront sensing image" title="Next image">&rarr;</button>
+            </div>
+            </div>
+            <div class="project-copy">
+              <p class="project-time">Aug. 2025 - Oct. 2026 / University of Arizona</p>
               <h3>Large Dynamic Range Wavefront Sensing with Bessel Beam</h3>
               <p>
-                I came up with a Bessel-beam wavefront-sensing architecture and
-                developed a hybrid PINN and gradient-descent phase-retrieval
-                framework. The work was validated against interferometer
-                measurements, achieving 0.37 lambda average surface RMSE and a
-                60 lambda peak-to-valley recoverable dynamic range.
+                BeZeL combines Bessel-beam phase encoding with deep learning
+                and physics-based phase retrieval for large-aberration
+                wavefront sensing. A cross-attention network estimates
+                Zernike coefficients from irradiance patterns recorded at two
+                camera planes. Multi-loss gradient-descent refinement and
+                calibration against interferometric references improve the
+                final reconstruction.
+              </p>
+              <p>
+                Across 100 independent experimental cases, the calibrated
+                pipeline achieved 0.342&lambda; mean reflected-wavefront RMSE
+                for inputs reaching 27.11&lambda; peak-to-valley, reducing
+                mean RMSE by 46.3% relative to uncalibrated retrieval.
+                Across 100 noiseless simulated cases, mean RMSE was
+                0.072&lambda; for inputs reaching 44.51&lambda; peak-to-valley.
+                The reconstruction represents 19 Wyant Zernike modes,
+                Z3&ndash;Z21.
               </p>
             </div>
           </article>
@@ -158,10 +279,11 @@
               <p class="project-time">Jan. 2026 - Present / NASA</p>
               <h3>Temporal Modulation Signal Extraction for Coronagraphic Imaging</h3>
               <p>
-                For coronagraphic imaging research, I developed a
-                signal-processing pipeline to extract sub-nanometer temporal
-                modulation from telescope primary-mirror data under ultra-low
-                signal-to-noise conditions.
+                Pixel-wise signal processing recovers temporal surface-height
+                modulation from telescope primary-mirror measurements with
+                picometer-level precision. The pipeline isolates weak modulated
+                signals under ultra-low signal-to-noise conditions to support
+                coronagraphic imaging research.
               </p>
             </div>
           </article>
@@ -174,12 +296,13 @@
               <p class="project-time">Jan. 2026 - Present / FreeFall Aerospace</p>
               <h3>Deflectometry Metrology of Large-Aperture Inflatable Space Antenna</h3>
               <p>
-                I set up a deflectometry system for full-aperture surface
-                characterization of a 1 m inflatable primary reflector under
-                high vacuum, operating at approximately 10^-5 Torr. The work
-                combined MATLAB and Zemax API workflows to improve surface
-                reconstruction, evaluate repeatability, and quantify transient
-                optical response.
+                Full-aperture deflectometry characterizes a 1 m inflatable
+                primary reflector under high vacuum at approximately
+                10<sup>&minus;5</sup> Torr. MATLAB and Zemax API workflows
+                support surface reconstruction, repeatability assessment,
+                and analysis of transient optical response. Mathematical
+                fitting models relate surface changes to temperature and
+                pressure variations, informing system analysis and optimization.
               </p>
             </div>
           </article>
@@ -192,10 +315,11 @@
               <p class="project-time">Aug. 2024 - Apr. 2025 / Samsung</p>
               <h3>Thermal Variation Study on the Athermal EUV Mirror with Deflectometry</h3>
               <p>
-                I worked with the team at Samsung to develop an ultra-precise
-                deflectometry approach for Cordierite EUV mirror surface-profile
-                metrology and thermal-expansion evaluation, reaching
-                approximately 3 nm precision.
+                Collaboration with Samsung established a deflectometry
+                approach for surface-profile metrology and thermal-expansion
+                evaluation of Cordierite EUV mirrors, reaching approximately
+                3 nm precision. The measurements characterize thermal changes
+                in mirror figure for athermal optical-system development.
               </p>
             </div>
           </article>
@@ -208,12 +332,16 @@
               <p class="project-time">May 2024 - May 2025 / NASA</p>
               <h3>FIREBall-2 Spectrometer Alignment Simulator</h3>
               <p>
-                I led the optical design, tolerance analysis, and implementation
-                of a simulator for FIREBall-2 spectrometer alignment
-                verification. I coordinated with vendors for custom optics,
-                managed lead times, brought up simulator hardware, and performed
-                optical simulations with tolerances and aberrations to match
-                experimental observations.
+                Led optical design, tolerance analysis, and hardware
+                implementation of a simulator for FIREBall-2 spectrometer
+                alignment verification. Coordinated custom optics with vendors
+                and managed component lead times through bench bring-up.
+                Simulation-to-experiment comparisons informed alignment and
+                calibration procedures, with quantitative checks of plate scale
+                and spectrometer performance across visible and DUV wavelengths.
+                A root cause investigation isolated gravity-induced mirror
+                aberration behind the initial PSF discrepancy using
+                interferometry, leading to a redesigned replacement optic.
               </p>
             </div>
           </article>
@@ -226,11 +354,10 @@
               <p class="project-time">Aug. 2023 - Dec. 2024 / Optical Perspectives Group</p>
               <h3>Bessel Beam for Optical Alignment</h3>
               <p>
-                I developed MATLAB and Zemax wave-propagation simulations of
-                Bessel beams in misaligned systems for precision optical
-                alignment. The work numerically validated Bessel-beam
-                propagation as a quasi-paraxial ray model for practical optical
-                systems.
+                MATLAB and Zemax wave-propagation models quantify Bessel-beam
+                behavior in misaligned optical systems. Numerical validation
+                established its use as a quasi-paraxial ray reference for
+                precision optical alignment.
               </p>
             </div>
           </article>
@@ -295,6 +422,8 @@
       </section>
     </main>
     <script src="music.js"></script>
+    <script src="c-scots.js"></script>
+    <script src="project-gallery.js"></script>
     <script src="site-protection.js"></script>
   </body>
 </html>

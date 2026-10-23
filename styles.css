@@ -727,6 +727,30 @@ h1::after {
   min-width: 0;
 }
 
+.c-scots-card, #bessel-wavefront-sensing { scroll-margin-top: 90px; }
+.project-gallery { min-width: 0; background: rgba(255, 255, 255, 0.86); }
+.project-gallery .project-media { height: auto; aspect-ratio: 16 / 12; }
+.project-gallery .project-media[hidden] { display: none; }
+.project-gallery .project-media a { display: block; width: 100%; height: 100%; min-height: 0; }
+.project-gallery .project-media img { width: 100%; height: 100%; object-fit: contain; }
+.project-gallery .c-scots-media { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.project-gallery-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; min-height: 48px; border-bottom: 1px solid rgba(20,20,18,.08); }
+.project-gallery-controls button { width: 44px; height: 44px; padding: 0; border: 0; background: transparent; font-size: 1.4rem; cursor: pointer; color: inherit; }
+.project-gallery-controls span { font-size: .8rem; font-variant-numeric: tabular-nums; }
+.project-gallery-controls button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.project-media.project-video-media { aspect-ratio: 16 / 12; grid-template-rows: minmax(0, 1fr) auto; }
+.project-video-media figcaption { margin-top: .5rem; font-size: .8rem; text-align: center; }
+.c-scots-media figcaption {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; font-size: 0.8rem;
+}
+.c-scots-media button {
+  font: inherit; color: inherit; background: transparent; border: 0;
+  text-decoration: underline; text-underline-offset: 3px;
+  cursor: pointer; min-height: 44px; padding: 0.4rem;
+}
+.c-scots-media button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
 .project-media {
   display: grid;
   width: 100%;
@@ -788,14 +812,16 @@ h1::after {
   line-height: 1.08;
 }
 
-.project-copy p:last-child {
-  margin: 0;
+.project-copy > p:not(.project-time) {
+  margin: 0 0 0.8rem;
   color: #373733;
   font-family: "Times New Roman", Times, Georgia, serif;
   font-size: 1rem;
   line-height: 1.42;
   overflow-wrap: anywhere;
 }
+
+.project-copy > p:last-child { margin-bottom: 0; }
 
 .honors-list {
   display: grid;
